@@ -1,4 +1,3 @@
-# historia-windows-pesquisa
 # **Evolução do Sistema Operacional Windows**
 Repositório destinado à pesquisa histórica das versões do Microsoft Windows
 
